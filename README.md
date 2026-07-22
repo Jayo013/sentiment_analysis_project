@@ -6,9 +6,9 @@ This project is a simple but practical implementation of **Sentiment Analysis** 
 
 ## 🚀 Demo
 
-Although the live Azure deployment has been deactivated due to cost, you can still view the working demo here:
+Although the live Azure deployment has been deactivated due to cost, a demo video will be added here soon:
 
-📽️ [Watch Demo Video](https://youtu.be/F6Ei2n-Ry1E) 
+📽️ Watch Demo Video — coming soon
 
 ---
 
@@ -46,7 +46,7 @@ Example:
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/your-username/sentiment-analysis.git](https://github.com/MNKolombage/sentiment_analysis_project.git)
+   git clone https://github.com/Jayo013/sentiment_analysis_project.git
    cd sentiment_analysis_project
 
 2. Install dependencies:
@@ -71,6 +71,5 @@ This project was inspired and guided by the YouTube tutorial series by Code Basi
 ---
 
 ## 🙋‍♂️ Author
-Maleesha Nuwanthi Kolombage
-📫 [LinkedIn](https://www.linkedin.com/in/maleesha-nuwanthi-6a744533b/)
+Jayoda Pramuditha
 
