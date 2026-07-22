@@ -46,7 +46,36 @@ def vectorizer(ds):
     return vectorized_lst_new
 
 
-def get_prediction(vectorized_text):
+SHORT_REVIEW_MAX_WORDS = 4
+
+POSITIVE_LEXICON = {
+    'good', 'great', 'excel', 'amaz', 'wonder', 'awesom', 'love', 'best',
+    'perfect', 'fantast', 'nice', 'wow', 'superb',
+}
+
+NEGATIVE_LEXICON = {
+    'bad', 'terribl', 'aw', 'worst', 'horribl', 'poor', 'hate', 'disappoint',
+    'useless', 'wast', 'broken', 'defect', 'fail', 'worthless',
+}
+
+def lexicon_override(preprocessed_text):
+    words = preprocessed_text.split()
+    if len(words) > SHORT_REVIEW_MAX_WORDS:
+        return None
+    has_positive = any(w in POSITIVE_LEXICON for w in words)
+    has_negative = any(w in NEGATIVE_LEXICON for w in words)
+    if has_negative and not has_positive:
+        return 'negative'
+    if has_positive and not has_negative:
+        return 'positive'
+    return None
+
+def get_prediction(vectorized_text, preprocessed_text=None):
+    if preprocessed_text is not None:
+        override = lexicon_override(preprocessed_text)
+        if override is not None:
+            return override
+
     prediction = model.predict(vectorized_text)
     if prediction == 1:
         return 'negative'
