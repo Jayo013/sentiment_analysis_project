@@ -92,11 +92,10 @@ http://127.0.0.1:5000
 
 ---
 
-## 📚 Tutorial Reference
+## 📚 My Demo Video
 
-This project was inspired by and developed with guidance from the Code Basics YouTube tutorial series.
 
-🎥 https://youtube.com/playlist?list=PL495mke12zYDPRGhXd6JGY5EUoksIVwYU
+🎥 [https://youtube.com/playlist?list=PL495mke12zYDPRGhXd6JGY5EUoksIVwYU](https://youtu.be/4gzDCULT6NY?si=c-JD1ft9gx4OmR9U)
 
 ---
 
